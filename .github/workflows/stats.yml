@@ -1,0 +1,28 @@
+name: Refresh contribution chart
+
+on:
+  schedule:
+    - cron: "27 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Read contribution totals from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/stats.py
+      - name: Save the chart if it changed
+        run: |
+          git add -- contributions.svg contributions-light.svg contributions-mobile.svg contributions-mobile-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub activity cards" -m "Update contribution totals, trends, streaks and records in both themes and screen sizes."
+          git push
