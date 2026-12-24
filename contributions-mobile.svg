@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="950" viewBox="0 0 420 950" role="img" aria-labelledby="title summary">
   <title id="title">GitHub contributions for @Erza</title>
-  <desc id="summary">7,320 contributions on 1,079 days since 2019. Current streak 1 day. Longest streak 25 days.</desc>
+  <desc id="summary">7,321 contributions on 1,076 days since 2019. Current streak 1 day. Longest streak 25 days.</desc>
   <defs>
     <linearGradient id="mint" x1="0" x2="0" y1="0" y2="1">
       <stop stop-color="#61eac3"/><stop offset="1" stop-color="#26b99c"/>
@@ -21,10 +21,10 @@
   <text x="52.0" y="39" text-anchor="start" font-size="19" font-weight="650" fill="#f2f6fc">Contributions</text>
   <text x="401.0" y="38" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">@Erza</text>
   <text x="19.0" y="81" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Total</text>
-  <text x="19.0" y="112" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">7,320</text>
+  <text x="19.0" y="112" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">7,321</text>
   <text x="19.0" y="133" text-anchor="start" font-size="13" font-weight="400" fill="#abc0d5">Since 2019</text>
   <text x="149.3" y="81" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">2026 to date</text>
-  <text x="149.3" y="112" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">970</text>
+  <text x="149.3" y="112" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">971</text>
   <text x="149.3" y="133" text-anchor="start" font-size="13" font-weight="550" fill="#61eac3">+311% vs ’25</text>
   <text x="279.7" y="81" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Best year</text>
   <text x="279.7" y="112" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">1,668</text>
@@ -88,11 +88,11 @@
   <text x="337.2" y="254.01999999999998" text-anchor="middle" font-size="12" font-weight="550" fill="#abc0d5">236</text>
   </g>
   <text x="337.2" y="294" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">2025</text>
-  <g class="bar"><title>2026 · 970</title>
-  <rect x="366.1" y="220.7" width="27.2" height="53.4" rx="3" fill="url(#mint)" />
+  <g class="bar"><title>2026 · 971</title>
+  <rect x="366.1" y="220.6" width="27.2" height="53.4" rx="3" fill="url(#mint)" />
   </g>
   <g paint-order="stroke" stroke="#101824" stroke-width="4">
-  <text x="379.8" y="213.65" text-anchor="middle" font-size="12" font-weight="550" fill="#61eac3">970</text>
+  <text x="379.8" y="213.595" text-anchor="middle" font-size="12" font-weight="550" fill="#61eac3">971</text>
   </g>
   <text x="379.8" y="294" text-anchor="middle" font-size="12" font-weight="600" fill="#61eac3">2026</text>
   <rect x="0.8" y="334.8" width="418.5" height="614.5" rx="17" fill="#101824" stroke="#2b384b" stroke-width="1.5"/>
@@ -104,9 +104,9 @@
   <text x="149.3" y="416" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Longest streak</text>
   <text x="149.3" y="447" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">25 days</text>
   <text x="279.7" y="416" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Active days</text>
-  <text x="279.7" y="447" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">1,079</text>
+  <text x="279.7" y="447" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">1,076</text>
   <text x="19.0" y="485" text-anchor="start" font-size="14" font-weight="600" fill="#f2f6fc">Monthly contributions</text>
-  <text x="401.0" y="485" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Dec so far · 258</text>
+  <text x="401.0" y="485" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Dec so far · 259</text>
   <text x="47.0" y="619.0" text-anchor="end" font-size="12" font-weight="400" fill="#abc0d5">0</text>
   <rect x="56.0" y="615.0" width="345.0" height="1.0" rx="0" fill="#263548" />
   <text x="47.0" y="599.0" text-anchor="end" font-size="12" font-weight="400" fill="#abc0d5">100</text>
@@ -119,8 +119,8 @@
   <rect x="56.0" y="535.0" width="345.0" height="1.0" rx="0" fill="#263548" />
   <text x="47.0" y="519.0" text-anchor="end" font-size="12" font-weight="400" fill="#abc0d5">500</text>
   <rect x="56.0" y="515.0" width="345.0" height="1.0" rx="0" fill="#263548" />
-  <path d="M61.0 612.0 L90.7 612.2 L120.5 614.6 L150.2 615.0 L179.9 615.0 L209.6 615.0 L239.4 614.4 L269.1 615.0 L298.8 613.8 L328.5 533.6 L358.3 562.0 L388.0 563.4 V615 H61Z" fill="url(#fade)"/>
-  <path d="M61.0 612.0 L90.7 612.2 L120.5 614.6 L150.2 615.0 L179.9 615.0 L209.6 615.0 L239.4 614.4 L269.1 615.0 L298.8 613.8 L328.5 533.6 L358.3 562.0 L388.0 563.4" stroke="#61eac3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M61.0 612.0 L90.7 612.2 L120.5 614.6 L150.2 615.0 L179.9 615.0 L209.6 615.0 L239.4 614.4 L269.1 615.0 L298.8 613.8 L328.5 533.6 L358.3 562.0 L388.0 563.2 V615 H61Z" fill="url(#fade)"/>
+  <path d="M61.0 612.0 L90.7 612.2 L120.5 614.6 L150.2 615.0 L179.9 615.0 L209.6 615.0 L239.4 614.4 L269.1 615.0 L298.8 613.8 L328.5 533.6 L358.3 562.0 L388.0 563.2" stroke="#61eac3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <circle cx="61.0" cy="612.0" r="2.5" fill="#61eac3"/>
   <g paint-order="stroke" stroke="#101824" stroke-width="3">
   <text x="61.0" y="603.0" text-anchor="middle" font-size="12" font-weight="600" fill="#abc0d5">15</text>
@@ -176,38 +176,38 @@
   <text x="358.3" y="553.0" text-anchor="middle" font-size="12" font-weight="600" fill="#abc0d5">265</text>
   </g>
   <text x="358.3" y="635" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Nov</text>
-  <circle cx="388.0" cy="563.4" r="4" fill="#61eac3"/>
+  <circle cx="388.0" cy="563.2" r="4" fill="#61eac3"/>
   <g paint-order="stroke" stroke="#101824" stroke-width="3">
-  <text x="388.0" y="554.4" text-anchor="middle" font-size="12" font-weight="600" fill="#61eac3">258</text>
+  <text x="388.0" y="554.2" text-anchor="middle" font-size="12" font-weight="600" fill="#61eac3">259</text>
   </g>
   <text x="388.0" y="635" text-anchor="middle" font-size="12" font-weight="600" fill="#61eac3">Dec</text>
   <text x="19.0" y="667" text-anchor="start" font-size="14" font-weight="600" fill="#f2f6fc">By weekday</text>
-  <text x="401.0" y="667" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Fri · 1,247</text>
+  <text x="401.0" y="667" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Fri · 1,246</text>
   <g class="bar"><title>Mon · 924</title>
   <rect x="31.0" y="705.5" width="30.6" height="41.5" rx="3" fill="#637fa6" />
   </g>
   <text x="46.3" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Mon</text>
-  <g class="bar"><title>Tue · 992</title>
-  <rect x="85.6" y="702.5" width="30.6" height="44.5" rx="3" fill="#637fa6" />
+  <g class="bar"><title>Tue · 996</title>
+  <rect x="85.6" y="702.2" width="30.6" height="44.8" rx="3" fill="#637fa6" />
   </g>
   <text x="100.9" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Tue</text>
   <g class="bar"><title>Wed · 1,039</title>
   <rect x="140.1" y="700.3" width="30.6" height="46.7" rx="3" fill="#637fa6" />
   </g>
   <text x="155.4" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Wed</text>
-  <g class="bar"><title>Thu · 1,102</title>
-  <rect x="194.7" y="697.5" width="30.6" height="49.5" rx="3" fill="#637fa6" />
+  <g class="bar"><title>Thu · 1,100</title>
+  <rect x="194.7" y="697.6" width="30.6" height="49.4" rx="3" fill="#637fa6" />
   </g>
   <text x="210.0" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Thu</text>
-  <g class="bar"><title>Fri · 1,247</title>
+  <g class="bar"><title>Fri · 1,246</title>
   <rect x="249.3" y="691.0" width="30.6" height="56.0" rx="3" fill="url(#mint)" />
   </g>
   <text x="264.6" y="767" text-anchor="middle" font-size="12" font-weight="600" fill="#61eac3">Fri</text>
-  <g class="bar"><title>Sat · 934</title>
-  <rect x="303.9" y="705.1" width="30.6" height="41.9" rx="3" fill="#637fa6" />
+  <g class="bar"><title>Sat · 935</title>
+  <rect x="303.9" y="705.0" width="30.6" height="42.0" rx="3" fill="#637fa6" />
   </g>
   <text x="319.1" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Sat</text>
-  <g class="bar"><title>Sun · 1,082</title>
+  <g class="bar"><title>Sun · 1,081</title>
   <rect x="358.4" y="698.4" width="30.6" height="48.6" rx="3" fill="#637fa6" />
   </g>
   <text x="373.7" y="767" text-anchor="middle" font-size="12" font-weight="400" fill="#abc0d5">Sun</text>
@@ -222,7 +222,7 @@
   <text x="279.7" y="851" text-anchor="start" font-size="24" font-weight="650" fill="#f2f6fc">414</text>
   <text x="279.7" y="872" text-anchor="start" font-size="13" font-weight="400" fill="#abc0d5">Dec 2020</text>
   <text x="19.0" y="904" text-anchor="start" font-size="14" font-weight="600" fill="#f2f6fc">Next milestone · 10,000</text>
-  <text x="401.0" y="904" text-anchor="end" font-size="14" font-weight="600" fill="#61eac3">2,680 to go</text>
+  <text x="401.0" y="904" text-anchor="end" font-size="14" font-weight="600" fill="#61eac3">2,679 to go</text>
   <rect x="19.0" y="918.0" width="382.0" height="9.0" rx="4.5" fill="#263548" />
-  <rect x="19.0" y="918.0" width="279.6" height="9.0" rx="4.5" fill="url(#mint)" />
+  <rect x="19.0" y="918.0" width="279.7" height="9.0" rx="4.5" fill="url(#mint)" />
 </svg>
