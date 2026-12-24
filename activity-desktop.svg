@@ -10,6 +10,32 @@
     </linearGradient>
     <style>
       text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Liberation Sans", sans-serif }
+      @media (prefers-color-scheme: light) {
+        [fill="#101824"] { fill: #ffffff }
+        [stroke="#101824"] { stroke: #ffffff }
+        [stop-color="#101824"] { stop-color: #ffffff }
+        [fill="#2b384b"] { fill: #d5dee9 }
+        [stroke="#2b384b"] { stroke: #d5dee9 }
+        [stop-color="#2b384b"] { stop-color: #d5dee9 }
+        [fill="#f2f6fc"] { fill: #162439 }
+        [stroke="#f2f6fc"] { stroke: #162439 }
+        [stop-color="#f2f6fc"] { stop-color: #162439 }
+        [fill="#abc0d5"] { fill: #4c617a }
+        [stroke="#abc0d5"] { stroke: #4c617a }
+        [stop-color="#abc0d5"] { stop-color: #4c617a }
+        [fill="#263548"] { fill: #e3eaf1 }
+        [stroke="#263548"] { stroke: #e3eaf1 }
+        [stop-color="#263548"] { stop-color: #e3eaf1 }
+        [fill="#637fa6"] { fill: #8da7c4 }
+        [stroke="#637fa6"] { stroke: #8da7c4 }
+        [stop-color="#637fa6"] { stop-color: #8da7c4 }
+        [fill="#61eac3"] { fill: #007b69 }
+        [stroke="#61eac3"] { stroke: #007b69 }
+        [stop-color="#61eac3"] { stop-color: #007b69 }
+        [fill="#26b99c"] { fill: #0cb89d }
+        [stroke="#26b99c"] { stroke: #0cb89d }
+        [stop-color="#26b99c"] { stop-color: #0cb89d }
+      }
       @media (prefers-reduced-motion: no-preference) {
         .bar { transform-box: fill-box; transform-origin: center bottom; animation: grow .55s ease-out }
         @keyframes grow { from { transform: scaleY(.1) } to { transform: scaleY(1) } }

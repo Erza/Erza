@@ -107,8 +107,14 @@ def axis_ticks(peak, intervals=4):
     return range(0, max(1, peak) + step, step)
 
 
-def chart(login, stats, *, mobile=False, light=False):
-    colors = LIGHT if light else DARK
+def chart(login, stats, *, mobile=False):
+    # Keep theme selection inside the SVG so it cannot override the width rule.
+    colors = DARK
+    light_rules = "\n        ".join(
+        f'[{attr}="{dark}"] {{ {attr}: {LIGHT[key]} }}'
+        for key, dark in DARK.items()
+        for attr in ("fill", "stroke", "stop-color")
+    )
     width, pad = (420, 19) if mobile else (780, 32)
     inner = width - 2 * pad
     right = width - pad
@@ -277,6 +283,9 @@ def chart(login, stats, *, mobile=False, light=False):
     </linearGradient>
     <style>
       text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Liberation Sans", sans-serif }}
+      @media (prefers-color-scheme: light) {{
+        {light_rules}
+      }}
       @media (prefers-reduced-motion: no-preference) {{
         .bar {{ transform-box: fill-box; transform-origin: center bottom; animation: grow .55s ease-out }}
         @keyframes grow {{ from {{ transform: scaleY(.1) }} to {{ transform: scaleY(1) }} }}
@@ -291,8 +300,6 @@ def chart(login, stats, *, mobile=False, light=False):
 if __name__ == "__main__":
     login, joined = profile()
     stats = summarize(contributions(login, joined, datetime.now(timezone.utc).date()))
-    for mobile in (False, True):
-        for light in (False, True):
-            suffix = ("-mobile" if mobile else "") + ("-light" if light else "")
-            svg = chart(login, stats, mobile=mobile, light=light)
-            (ROOT / f"contributions{suffix}.svg").write_bytes(svg.encode())
+    for layout in ("desktop", "mobile"):
+        svg = chart(login, stats, mobile=layout == "mobile")
+        (ROOT / f"activity-{layout}.svg").write_bytes(svg.encode())
