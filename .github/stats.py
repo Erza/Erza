@@ -118,9 +118,9 @@ def chart(login, stats, *, mobile=False, light=False):
     best = stats["best"]
     total, goal = stats["total"], stats["goal"]
     size = 14 if mobile else 16
-    top = 320 if mobile else 364
-    lower = top + 14
-    height = lower + (616 if mobile else 520)
+    top = 320 if mobile else 276
+    lower = top + (14 if mobile else 12)
+    height = lower + (616 if mobile else 398)
     parts = []
     add = parts.append
 
@@ -136,11 +136,12 @@ def chart(login, stats, *, mobile=False, light=False):
     def card(y, h, title, icon, note):
         rect(.75, y + .75, width - 1.5, h - 1.5, "bg", 17,
              f'stroke="{colors["edge"]}" stroke-width="1.5"')
-        add(f'<path d="{icon}" transform="translate({pad} {y+20})" '
+        header = y + (39 if mobile else 33)
+        add(f'<path d="{icon}" transform="translate({pad} {header-19})" '
             f'stroke="{colors["accent"]}" fill="none" stroke-width="2.6" '
             'stroke-linecap="round" stroke-linejoin="round"/>')
-        text(pad + 33, y + 39, title, 19 if mobile else 21, weight=650)
-        text(right, y + 38, note, size - 1, "muted", anchor="end")
+        text(pad + 33, header, title, 19 if mobile else 20, weight=650)
+        text(right, header - 1, note, size - 1, "muted", anchor="end")
 
     def column(i):
         return pad + i * (inner + (9 if mobile else 26)) / 3
@@ -148,9 +149,9 @@ def chart(login, stats, *, mobile=False, light=False):
     def metric(i, y, label, value, detail="", highlight=False):
         x = column(i)
         text(x, y, label, size, "muted")
-        text(x, y + (31 if mobile else 38), value, 26 if mobile else 35, weight=650)
+        text(x, y + 31, value, 26 if mobile else 30, weight=650)
         if detail:
-            text(x, y + (52 if mobile else 62), detail, size - 1,
+            text(x, y + 52, detail, size - 1,
                  "accent" if highlight else "muted", 550 if highlight else 400)
 
     def bars(items, x, baseline, w, h, focus, axis_max=None):
@@ -186,11 +187,12 @@ def chart(login, stats, *, mobile=False, light=False):
     change = "No prior activity" if growth is None else f"{growth:+,.0f}% vs {year-1} YTD"
     if mobile and growth is not None:
         change = f"{growth:+,.0f}% vs ’{str(year-1)[2:]}"
-    metric(0, 81, "Total", f"{total:,}", f"Since {min(years)}")
-    metric(1, 81, f"{year} to date", f"{years[year]:,}", change, growth is not None)
-    metric(2, 81, "Best year", f"{years[best]:,}", str(best) if total else "—")
-    baseline = top - 46
-    plot_h = 110 if mobile else 134
+    metric_y = 81 if mobile else 62
+    metric(0, metric_y, "Total", f"{total:,}", f"Since {min(years)}")
+    metric(1, metric_y, f"{year} to date", f"{years[year]:,}", change, growth is not None)
+    metric(2, metric_y, "Best year", f"{years[best]:,}", str(best) if total else "—")
+    baseline = top - (46 if mobile else 38)
+    plot_h = 110 if mobile else 94
     ticks = axis_ticks(years[best])
     plot_x = pad + (42 if mobile else 52)
     for tick in ticks:
@@ -204,21 +206,22 @@ def chart(login, stats, *, mobile=False, light=False):
     for i, (label, key) in enumerate([("Current streak", "streak"), ("Longest streak", "longest"),
                                        ("Active days", "active")]):
         n = stats[key]
-        metric(i, lower + 82, label, f"{n:,}" if i == 2 else f"{n} day{'s' if n != 1 else ''}")
+        metric(i, lower + (82 if mobile else metric_y), label, f"{n:,}" if i == 2 else f"{n} day{'s' if n != 1 else ''}")
 
     # The mobile layout stacks the two small charts to keep their labels readable.
-    y = lower + (151 if mobile else 167)
+    y = lower + (151 if mobile else 125)
     w = inner if mobile else inner / 2 - 20
     months = stats["months"]
     text(pad, y, "Monthly contributions", size, weight=600)
     text(pad+w, y, f'{months[-1][0]} so far · {months[-1][1]:,}', size-1, "muted", anchor="end")
     ticks = axis_ticks(max(n for _, n in months), intervals=5)
-    baseline = y + 130
+    plot_h = 100 if mobile else 80
+    baseline = y + plot_h + (30 if mobile else 24)
     left = pad + (42 if ticks[-1] < 1000 else 54)
     step = (pad + w - 13 - left) / (len(months) - 1)
 
     def month_y(count):
-        return baseline - 100 * count / ticks[-1]
+        return baseline - plot_h * count / ticks[-1]
 
     for tick in ticks:
         text(left - 14, month_y(tick) + 4, f"{tick:,}", 12, "muted", anchor="end")
@@ -244,19 +247,19 @@ def chart(login, stats, *, mobile=False, light=False):
     text(x, y, "By weekday", size, weight=600)
     text(right, y, f'{weekdays[busiest][0]} · {weekdays[busiest][1]:,}' if total else "—",
          size-1, "muted", anchor="end")
-    bars(weekdays, x, y+80 if mobile else y+130, w, 56 if mobile else 100, busiest)
+    bars(weekdays, x, y+80 if mobile else baseline, w, 56 if mobile else plot_h, busiest)
 
-    y += 140 if mobile else 190
+    y += 140 if mobile else 155
     rect(pad, y-15, inner, 1, "line")
     for i, (label, value, stamp) in enumerate(stats["records"]):
         x = column(i)
         text(x, y+13, label, size, "muted")
-        text(x, y+44, f"{value:,}", 24 if mobile else 27, weight=650)
+        text(x, y + (44 if mobile else 39), f"{value:,}", 24, weight=650)
         if i == 1 and total:
             stamp = f"Wk of {stamp[:-4]}’{stamp[-2:]}" if mobile else f"Week of {stamp}"
-        text(x, y+65, stamp if total else "—", size-1, "muted")
+        text(x, y + (65 if mobile else 58), stamp if total else "—", size-1, "muted")
 
-    y = height - 46
+    y = height - (46 if mobile else 35)
     text(pad, y, f"Next milestone · {goal:,}", size, weight=600)
     text(right, y, f"{goal-total:,} to go", size, "accent", 600, "end")
     rect(pad, y+14, inner, 9, "line", 4.5)
