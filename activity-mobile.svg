@@ -124,7 +124,7 @@
   <rect x="0.8" y="334.8" width="418.5" height="614.5" rx="17" fill="#101824" stroke="#2b384b" stroke-width="1.5"/>
   <path d="M0 12H5L9 2L14 21L18 12H23" transform="translate(19 354)" stroke="#61eac3" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="52.0" y="373" text-anchor="start" font-size="19" font-weight="650" fill="#f2f6fc">Activity</text>
-  <text x="401.0" y="372" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Updated 28 Dec 2026</text>
+  <text x="401.0" y="372" text-anchor="end" font-size="13" font-weight="400" fill="#abc0d5">Updated 29 Dec 2026</text>
   <text x="19.0" y="416" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Current streak</text>
   <text x="19.0" y="447" text-anchor="start" font-size="26" font-weight="650" fill="#f2f6fc">0 days</text>
   <text x="149.3" y="416" text-anchor="start" font-size="14" font-weight="400" fill="#abc0d5">Longest streak</text>
